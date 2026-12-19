@@ -134,12 +134,15 @@ Run the files in order:
 
 **Opportunity dashboard charts:** Opportunities by Stage, Opportunities Created Over Time, Won Revenue by Close Year, Won Revenue by Industry, Closed Lost by Reason, Open Pipeline by Forecast Category, Won Revenue by Region, Win Rate by Lead Source.
 
-Add dashboard images to `screenshots/` and link them here:
+### Dashboard previews
 
-```
-![Opportunity overview](screenshots/opportunity_page1.png)
-![Sales performance](screenshots/opportunity_page2.png)
-```
+**Lead Analytics Dashboard (Power BI)**
+
+![Lead Analytics Dashboard](screenshots/lead_dashboard.png)
+
+**Opportunity Analytics Dashboard (Power BI)**
+
+![Opportunity Analytics Dashboard](screenshots/opportunity_dashboard.png)
 
 ## 10. Key findings
 
